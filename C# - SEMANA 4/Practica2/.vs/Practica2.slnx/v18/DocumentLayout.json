@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jhade\\OneDrive\\Desktop\\C# - SEMANA 4\\Practica2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{91E71A84-73A9-4619-98A6-37E66679F391}|Practica2\\Practica2.csproj|c:\\users\\jhade\\onedrive\\desktop\\c# - semana 4\\practica2\\practica2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E71A84-73A9-4619-98A6-37E66679F391}|Practica2\\Practica2.csproj|solutionrelative:practica2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jhade\\OneDrive\\Desktop\\C# - SEMANA 4\\Practica2\\Practica2\\Program.cs",
+              "RelativeDocumentMoniker": "Practica2\\Program.cs",
+              "ToolTip": "C:\\Users\\jhade\\OneDrive\\Desktop\\C# - SEMANA 4\\Practica2\\Practica2\\Program.cs",
+              "RelativeToolTip": "Practica2\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T01:07:31.555Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
